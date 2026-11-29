@@ -1,0 +1,106 @@
+{
+  "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "python": "3.12.16 (main, Nov 24 2026, 05:00:06) [GCC 14.2.0]",
+  "os_release": {
+    "NAME": "Debian GNU/Linux",
+    "ID": "debian",
+    "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+    "VERSION_ID": "13",
+    "VERSION": "13 (trixie)",
+    "VERSION_CODENAME": "trixie",
+    "DEBIAN_VERSION_FULL": "13.8",
+    "HOME_URL": "https://www.debian.org/",
+    "SUPPORT_URL": "https://www.debian.org/support",
+    "BUG_REPORT_URL": "https://bugs.debian.org/"
+  },
+  "cpu": "",
+  "logical_cpus": 28,
+  "physical_cores": 14,
+  "ram_bytes": 8270262272,
+  "hardware": {
+    "cpu": {
+      "exit_code": 0,
+      "stdout": "Architecture:                         x86_64\nCPU op-mode(s):                       32-bit, 64-bit\nAddress sizes:                        46 bits physical, 48 bits virtual\nByte Order:                           Little Endian\nCPU(s):                               28\nOn-line CPU(s) list:                  0-27\nVendor ID:                            GenuineIntel\nModel name:                           Intel(R) Xeon(R) CPU E5-2680 v4 @ 2.40GHz\nCPU family:                           6\nModel:                                79\nThread(s) per core:                   2\nCore(s) per socket:                   14\nSocket(s):                            1\nStepping:                             1\nBogoMIPS:                             4788.90\nFlags:                                fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon rep_good nopl xtopology cpuid tsc_known_freq pni pclmulqdq vmx ssse3 fma cx16 pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch pti ssbd ibrs ibpb stibp tpr_shadow ept vpid ept_ad fsgsbase bmi1 hle avx2 smep bmi2 erms invpcid rtm rdseed adx smap xsaveopt vnmi md_clear flush_l1d arch_capabilities\nVirtualization:                       VT-x\nHypervisor vendor:                    Microsoft\nVirtualization type:                  full\nL1d cache:                            448 KiB (14 instances)\nL1i cache:                            448 KiB (14 instances)\nL2 cache:                             3.5 MiB (14 instances)\nL3 cache:                             35 MiB (1 instance)\nNUMA node(s):                         1\nNUMA node0 CPU(s):                    0-27\nVulnerability Gather data sampling:   Not affected\nVulnerability Itlb multihit:          KVM: Mitigation: VMX disabled\nVulnerability L1tf:                   Mitigation; PTE Inversion\nVulnerability Mds:                    Mitigation; Clear CPU buffers; SMT Host state unknown\nVulnerability Meltdown:               Mitigation; PTI\nVulnerability Mmio stale data:        Mitigation; Clear CPU buffers; SMT Host state unknown\nVulnerability Reg file data sampling: Not affected\nVulnerability Retbleed:               Not affected\nVulnerability Spec rstack overflow:   Not affected\nVulnerability Spec store bypass:      Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:             Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:             Mitigation; Retpolines; IBPB conditional; IBRS_FW; STIBP conditional; RSB filling; PBRSB-eIBRS Not affected; BHI Retpoline\nVulnerability Srbds:                  Not affected\nVulnerability Tsx async abort:        Mitigation; Clear CPU buffers; SMT Host state unknown",
+      "stderr": ""
+    },
+    "disks": {
+      "exit_code": 0,
+      "stdout": "NAME    SIZE ROTA TRAN MODEL\nloop0 794.4M    1      \nloop1 615.1M    1      \nsda   388.6M    1      Virtual Disk    \nsdb     186M    1      Virtual Disk    \nsdc       2G    1      Virtual Disk    \nsde     140M    1      Virtual Disk    \nsdf       1T    1      Virtual Disk",
+      "stderr": ""
+    },
+    "cache_mount": {
+      "exit_code": 0,
+      "stdout": "FSTYPE  SOURCE  TARGET\noverlay overlay /",
+      "stderr": ""
+    },
+    "thp": {
+      "exit_code": 0,
+      "stdout": "always [madvise] never",
+      "stderr": ""
+    }
+  },
+  "shardfold_version": "1.2.2",
+  "shardfold_banner": "Shardfold Evaluation Binary v1.2.2 — Confidential Trade Secret. Reverse engineering prohibited.\nshardfold-eval: Usage: shardfold-eval compress [--profile cpu|gpu] <input> <output> | decompress <input> <output> | inspect <archive> | bench <input> [iters] | bench-gpu-format <input> [iters] | bench-tensor <archive> <name|__first__> [iters] | bench-bw [mb] | compress-sharded <model.safetensors.index.json> <output_dir> | inspect-sharded <model.sfld.index.json> | extract-sharded <model.sfld.index.json> <tensor_name> <output_raw_path> | license-status",
+  "shardfold_archive_sha256": "bd175fd17bb42cf0ae0e12793c49f1fa6c620da478c8bc264f838f0293692092",
+  "shardfold_binary_sha256": "2b11be58867d3fc4f3077d9c8dec3c57e53a21bdecb412bac34158120936b4ac",
+  "shardfold_compiler": "not embedded in the release binary",
+  "packages": {
+    "psutil": "7.2.2",
+    "zipnn": "0.5.4",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.5.5",
+    "safetensors": "0.8.0"
+  },
+  "native_libraries": {
+    "zstd": "1.5.7",
+    "lz4": "1.10.0"
+  },
+  "compiler_in_environment": {
+    "exit_code": 0,
+    "stdout": "cc (Debian 14.2.0-19) 14.2.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+    "stderr": ""
+  },
+  "nvidia": {
+    "error": "[Errno 2] No such file or directory: 'nvidia-smi'"
+  },
+  "nvidia_operating_state": {
+    "error": "[Errno 2] No such file or directory: 'nvidia-smi'"
+  },
+  "cuda_compiler_in_environment": {
+    "error": "[Errno 2] No such file or directory: 'nvcc'"
+  },
+  "protocol": {
+    "scope": "warm-cache file-to-file, output close without fsync",
+    "iterations": 5,
+    "warmups": 1,
+    "cpu_affinity": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22
+    ],
+    "seed": 121,
+    "tools": [
+      "shardfold",
+      "zipnn",
+      "zstd-3",
+      "zstd-19",
+      "lz4-1"
+    ],
+    "hash": "SHA-256 of the complete restored file after timing",
+    "compression_workers": 12,
+    "shardfold_workers": "release default on the shared CPU affinity",
+    "native_timing": "process launch through exit for ShardFold, zstd and LZ4",
+    "zipnn_timing": "file open through output close, after imports",
+    "peak_rss": "process working set sampled every 2 ms, including runtime"
+  }
+}

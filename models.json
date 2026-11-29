@@ -1,0 +1,35 @@
+[
+  {
+    "id": "smol",
+    "repo_id": "HuggingFaceTB/SmolLM2-135M",
+    "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+    "filename": "model.safetensors",
+    "bytes": 269060552,
+    "sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "zipnn_dtype": "bfloat16",
+    "dtypes": { "BF16": { "tensors": 272, "bytes": 269030016 } }
+  },
+  {
+    "id": "qwen-bf16",
+    "repo_id": "Qwen/Qwen2.5-0.5B",
+    "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "filename": "model.safetensors",
+    "bytes": 988097824,
+    "sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "zipnn_dtype": "bfloat16",
+    "dtypes": { "BF16": { "tensors": 290, "bytes": 988065536 } }
+  },
+  {
+    "id": "qwen-fp8",
+    "repo_id": "Qwen/Qwen3-0.6B-FP8",
+    "revision": "e5be08033360965ceca7b0ffd72d521a51331ce0",
+    "filename": "model.safetensors",
+    "bytes": 1062975744,
+    "sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "zipnn_dtype": "float8_e4m3fn",
+    "dtypes": {
+      "BF16": { "tensors": 311, "bytes": 622514688 },
+      "F8_E4M3": { "tensors": 196, "bytes": 440401920 }
+    }
+  }
+]
