@@ -39,10 +39,10 @@
   },
   "shardfold_version": "1.2.3",
   "shardfold_archive_sha256": "44e15e7399eb769b74a1e346718ee533f700f9d4a61eee8a4851af8402d72ad0",
-  "shardfold_release_commit": "87b90b13cf65171cc6f2789cb2010b6d16174656",
+  "shardfold_release_commit": "2d439782bfe9ab0b415c0ab53deeba987fcd33eb",
   "harness_sha256": "bd951a835bdcda9a43d0b3083f250a2c19ddf770c50eae8e5de741f47ed0b4cd",
   "shared_harness_sha256": "0d2c375dd1c74983a525185d32a4bae4d0f646748bc659aead552c0b8a597d84",
-  "model_manifest_sha256": "8482acaa544d163d17760008df84bcf746814cc539e1e200eaf11607e1b8a5cd",
+  "model_manifest_sha256": "7d6dea5a7147eaacfb8828ab18d405ecb58b2c9720b942c8de3ea05f1f56fbaf",
   "shardfold_cli_sha256": "30bed8d12c230972cdab978251c5f60b32bf2b513482221284f2efabc9c4b2b4",
   "shardfold_library_sha256": "191cf831f7c8ded62a0b300385ff3702a04945b10545c5c92e0ff35f7ae4efec",
   "shardfold_header_sha256": "4eb969f78861496d68e6496a3265bad882a2c826aae43ed69608e3f96e8955a2",
@@ -137,8 +137,7 @@
     "github_release": "https://github.com/shardfold/shardfold/releases/tag/v1.2.3",
     "github_published_archive_digest": "sha256:44e15e7399eb769b74a1e346718ee533f700f9d4a61eee8a4851af8402d72ad0",
     "github_published_checksum_manifest_digest": "sha256:51ae02249c3fb761deabcd887663261c3630a490507a443c549dbebbdae01892",
-    "github_annotated_tag_object": "ec9e9f4844a30370379524c601746156d6534d74",
-    "github_resolved_tag_commit": "87b90b13cf65171cc6f2789cb2010b6d16174656",
+    "github_resolved_tag_commit": "2d439782bfe9ab0b415c0ab53deeba987fcd33eb",
     "asset_source": "Local copy matched against the published GitHub asset digest"
   },
   "container_resources": {

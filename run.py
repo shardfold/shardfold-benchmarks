@@ -29,7 +29,8 @@ ROOT = Path(__file__).resolve().parent
 TOOLS = ("shardfold", "zipnn", "zstd-3", "zstd-19", "lz4-1")
 BLOCK = 8 * 1024**2
 RELEASE_VERSION = "1.2.3"
-RELEASE_COMMIT = "87b90b13cf65171cc6f2789cb2010b6d16174656"
+# Commit referenced by the public distribution tag.
+RELEASE_COMMIT = "2d439782bfe9ab0b415c0ab53deeba987fcd33eb"
 ARCHIVE_SHA256 = "44e15e7399eb769b74a1e346718ee533f700f9d4a61eee8a4851af8402d72ad0"
 RELEASE_BASE = "https://shardfold.com/api/releases"
 ARCHIVE_NAME = f"shardfold-{RELEASE_VERSION}-linux-x86_64.tar.gz"

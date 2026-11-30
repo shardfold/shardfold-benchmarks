@@ -63,7 +63,9 @@ LZ4 -1 stores about 99.8% of the original bytes across these checkpoints, yieldi
 
 Use Linux x86-64 containers, 12 distinct CPU cores and at least 10 GiB of free Docker storage. Allow 7 GiB of container RAM and disable container swap on a cgroup v2 host or VM. The memory run needs 4 GiB of tmpfs at /dev/shm. The build uses Docker Hub, Debian, PyPI and PyTorch. The harness downloads and verifies the pinned checkpoints from Hugging Face on first use.
 
-Obtain the official Linux x86-64 archive and `SHA256SUMS.txt` from the v1.2.3 release for commit `87b90b13cf65171cc6f2789cb2010b6d16174656`. Place both in a directory named `release` beside this README. Both harnesses check the archive against the manifest and the pinned SHA-256 `44e15e7399eb769b74a1e346718ee533f700f9d4a61eee8a4851af8402d72ad0`. [ShardFold v1.2.3 release](https://github.com/shardfold/shardfold/releases/tag/v1.2.3)
+Obtain the official Linux x86-64 archive and `SHA256SUMS.txt` from the public v1.2.3 release (tag commit `2d439782bfe9ab0b415c0ab53deeba987fcd33eb`). Place both in a directory named `release` beside this README. Both harnesses check the archive against the manifest and the pinned SHA-256 `44e15e7399eb769b74a1e346718ee533f700f9d4a61eee8a4851af8402d72ad0`. [ShardFold v1.2.3 release](https://github.com/shardfold/shardfold/releases/tag/v1.2.3)
+
+The published environment files record the SHA-256 of the LF-encoded public `models.json`. The original measurement logs used the same manifest with CRLF line endings. The checkpoint revisions, sizes, and SHA-256 digests are identical. The recorded harness hashes refer to the scripts used for the measurements.
 
 ```sh
 docker build --platform linux/amd64 -t shardfold-bench:repro .
