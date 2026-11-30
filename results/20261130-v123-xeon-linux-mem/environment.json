@@ -1,0 +1,150 @@
+{
+  "status": "complete",
+  "container_image_id": "sha256:8bef375168133ef7e2cc5f74ae0f45165da889f69dd8be061607789d131580a9",
+  "os": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+  "os_release": {
+    "NAME": "Debian GNU/Linux",
+    "ID": "debian",
+    "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+    "VERSION_ID": "13",
+    "VERSION": "13 (trixie)",
+    "VERSION_CODENAME": "trixie",
+    "DEBIAN_VERSION_FULL": "13.8",
+    "HOME_URL": "https://www.debian.org/",
+    "SUPPORT_URL": "https://www.debian.org/support",
+    "BUG_REPORT_URL": "https://bugs.debian.org/"
+  },
+  "python": "3.12.16 (main, Nov 24 2026, 05:00:06) [GCC 14.2.0]",
+  "ram_bytes": 8270249984,
+  "host_swap_bytes": 2147483648,
+  "container_swap_max": "0",
+  "container_swap_current": "0",
+  "cpu_model": "Intel(R) Xeon(R) CPU E5-2680 v4 @ 2.40GHz",
+  "packages": {
+    "zipnn": "0.5.4",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.5.5",
+    "safetensors": "0.8.0",
+    "psutil": "7.2.2",
+    "zstandard": "0.25.0",
+    "lz4": "4.4.5"
+  },
+  "native_libraries": {
+    "libzstd.so.1": "1.5.7",
+    "liblz4.so.1": "1.10.0"
+  },
+  "payload_preparation_cli_versions": {
+    "zstd": "1.5.7",
+    "lz4": "1.10.0"
+  },
+  "shardfold_version": "1.2.3",
+  "shardfold_archive_sha256": "44e15e7399eb769b74a1e346718ee533f700f9d4a61eee8a4851af8402d72ad0",
+  "shardfold_release_commit": "87b90b13cf65171cc6f2789cb2010b6d16174656",
+  "harness_sha256": "bd951a835bdcda9a43d0b3083f250a2c19ddf770c50eae8e5de741f47ed0b4cd",
+  "shared_harness_sha256": "0d2c375dd1c74983a525185d32a4bae4d0f646748bc659aead552c0b8a597d84",
+  "model_manifest_sha256": "8482acaa544d163d17760008df84bcf746814cc539e1e200eaf11607e1b8a5cd",
+  "shardfold_cli_sha256": "30bed8d12c230972cdab978251c5f60b32bf2b513482221284f2efabc9c4b2b4",
+  "shardfold_library_sha256": "191cf831f7c8ded62a0b300385ff3702a04945b10545c5c92e0ff35f7ae4efec",
+  "shardfold_header_sha256": "4eb969f78861496d68e6496a3265bad882a2c826aae43ed69608e3f96e8955a2",
+  "protocol": {
+    "cpu_affinity": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22
+    ],
+    "rayon_num_threads": 12,
+    "shm_mount": "tmpfs rw,nosuid,nodev,noexec,relatime,size=4194304k",
+    "iterations": 5,
+    "warmups": 2,
+    "seed": 121,
+    "routes": {
+      "shardfold-ram": "resident bytes → caller pre-allocated buffer (CRC32C)",
+      "shardfold": "tmpfs pathname → caller pre-allocated buffer (CRC32C)",
+      "zipnn": "resident bytes → internally allocated buffer",
+      "zstd-3": "resident bytes → caller pre-allocated buffer",
+      "zstd-19": "resident bytes → caller pre-allocated buffer",
+      "lz4-1": "resident bytes → caller pre-allocated buffer"
+    },
+    "thread_observation": "Process thread count sampled every ~2 ms from go through post-decode verification. Includes idle threads and can miss short-lived threads. CPU equivalents are process CPU time divided by decode wall time.",
+    "peak_rss": "Linux VmHWM reset before each decode and read before SHA-256. Includes resident input copies, preallocated output and process runtime. tmpfs backing pages are not attributed to RSS unless mapped.",
+    "payloads": "Encoded once per combination outside timing with the prior run's options. Only one encoded payload at a time in /dev/shm.",
+    "hash": "SHA-256 over the entire restored buffer, after every decode including the warmup",
+    "scope": "Decompression calls only. No subprocess startup, compressed staging, file output or hashing is timed.",
+    "units": "Decimal MB and GB"
+  },
+  "checkpoints": [
+    {
+      "id": "smol",
+      "repo_id": "HuggingFaceTB/SmolLM2-135M",
+      "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+      "filename": "model.safetensors",
+      "bytes": 269060552,
+      "sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+      "zipnn_dtype": "bfloat16",
+      "dtypes": {
+        "BF16": {
+          "tensors": 272,
+          "bytes": 269030016
+        }
+      }
+    },
+    {
+      "id": "qwen-bf16",
+      "repo_id": "Qwen/Qwen2.5-0.5B",
+      "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+      "filename": "model.safetensors",
+      "bytes": 988097824,
+      "sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+      "zipnn_dtype": "bfloat16",
+      "dtypes": {
+        "BF16": {
+          "tensors": 290,
+          "bytes": 988065536
+        }
+      }
+    },
+    {
+      "id": "qwen-fp8",
+      "repo_id": "Qwen/Qwen3-0.6B-FP8",
+      "revision": "e5be08033360965ceca7b0ffd72d521a51331ce0",
+      "filename": "model.safetensors",
+      "bytes": 1062975744,
+      "sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+      "zipnn_dtype": "float8_e4m3fn",
+      "dtypes": {
+        "BF16": {
+          "tensors": 311,
+          "bytes": 622514688
+        },
+        "F8_E4M3": {
+          "tensors": 196,
+          "bytes": 440401920
+        }
+      }
+    }
+  ],
+  "measured_combinations": 18,
+  "release_provenance": {
+    "github_release": "https://github.com/shardfold/shardfold/releases/tag/v1.2.3",
+    "github_published_archive_digest": "sha256:44e15e7399eb769b74a1e346718ee533f700f9d4a61eee8a4851af8402d72ad0",
+    "github_published_checksum_manifest_digest": "sha256:51ae02249c3fb761deabcd887663261c3630a490507a443c549dbebbdae01892",
+    "github_annotated_tag_object": "ec9e9f4844a30370379524c601746156d6534d74",
+    "github_resolved_tag_commit": "87b90b13cf65171cc6f2789cb2010b6d16174656",
+    "asset_source": "Local copy matched against the published GitHub asset digest"
+  },
+  "container_resources": {
+    "memory_max_bytes": 7516192768,
+    "swap_max_bytes": 0,
+    "shm_bytes": 4294967296,
+    "effective_cpuset": "0,2,4,6,8,10,12,14,16,18,20,22"
+  }
+}

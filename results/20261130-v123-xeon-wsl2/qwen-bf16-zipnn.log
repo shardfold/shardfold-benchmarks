@@ -1,0 +1,24 @@
+{"tool": "zipnn", "phase": "compress", "argv": ["python", "run.py", "_zipnn", "compress", "qwen-bf16.safetensors", "compressed", "bfloat16", "12"]}
+{"seconds": 3.3367962830000124}
+{"tool": "zipnn", "phase": "decompress", "argv": ["python", "run.py", "_zipnn", "decompress", "compressed", "restored.safetensors", "bfloat16", "12"]}
+{"seconds": 2.9867175990000305}
+{"tool": "zipnn", "phase": "compress", "argv": ["python", "run.py", "_zipnn", "compress", "qwen-bf16.safetensors", "compressed", "bfloat16", "12"]}
+{"seconds": 3.6965377389999503}
+{"tool": "zipnn", "phase": "decompress", "argv": ["python", "run.py", "_zipnn", "decompress", "compressed", "restored.safetensors", "bfloat16", "12"]}
+{"seconds": 2.917018596999924}
+{"tool": "zipnn", "phase": "compress", "argv": ["python", "run.py", "_zipnn", "compress", "qwen-bf16.safetensors", "compressed", "bfloat16", "12"]}
+{"seconds": 2.748987941999985}
+{"tool": "zipnn", "phase": "decompress", "argv": ["python", "run.py", "_zipnn", "decompress", "compressed", "restored.safetensors", "bfloat16", "12"]}
+{"seconds": 2.1355896609998126}
+{"tool": "zipnn", "phase": "compress", "argv": ["python", "run.py", "_zipnn", "compress", "qwen-bf16.safetensors", "compressed", "bfloat16", "12"]}
+{"seconds": 3.2809704679998504}
+{"tool": "zipnn", "phase": "decompress", "argv": ["python", "run.py", "_zipnn", "decompress", "compressed", "restored.safetensors", "bfloat16", "12"]}
+{"seconds": 4.616131732999747}
+{"tool": "zipnn", "phase": "compress", "argv": ["python", "run.py", "_zipnn", "compress", "qwen-bf16.safetensors", "compressed", "bfloat16", "12"]}
+{"seconds": 3.000362178999694}
+{"tool": "zipnn", "phase": "decompress", "argv": ["python", "run.py", "_zipnn", "decompress", "compressed", "restored.safetensors", "bfloat16", "12"]}
+{"seconds": 3.458648456999981}
+{"tool": "zipnn", "phase": "compress", "argv": ["python", "run.py", "_zipnn", "compress", "qwen-bf16.safetensors", "compressed", "bfloat16", "12"]}
+{"seconds": 3.617361646000063}
+{"tool": "zipnn", "phase": "decompress", "argv": ["python", "run.py", "_zipnn", "decompress", "compressed", "restored.safetensors", "bfloat16", "12"]}
+{"seconds": 2.2962090129999524}

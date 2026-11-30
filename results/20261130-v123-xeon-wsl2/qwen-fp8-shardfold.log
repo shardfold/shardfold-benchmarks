@@ -1,0 +1,36 @@
+{"tool": "shardfold", "phase": "compress", "argv": ["shardfold-eval", "compress", "qwen-fp8.safetensors", "compressed"]}
+Shardfold Evaluation Binary v1.2.3 — Confidential Trade Secret. Reverse engineering prohibited.
+{"original_bytes":1062975744,"compressed_bytes":789229433,"ratio_pct":74.247}
+{"tool": "shardfold", "phase": "decompress", "argv": ["shardfold-eval", "decompress", "compressed", "restored.safetensors"]}
+Shardfold Evaluation Binary v1.2.3 — Confidential Trade Secret. Reverse engineering prohibited.
+{"original_bytes":1062975744,"compressed_bytes":789229433,"ratio_pct":74.247}
+{"tool": "shardfold", "phase": "compress", "argv": ["shardfold-eval", "compress", "qwen-fp8.safetensors", "compressed"]}
+Shardfold Evaluation Binary v1.2.3 — Confidential Trade Secret. Reverse engineering prohibited.
+{"original_bytes":1062975744,"compressed_bytes":789229433,"ratio_pct":74.247}
+{"tool": "shardfold", "phase": "decompress", "argv": ["shardfold-eval", "decompress", "compressed", "restored.safetensors"]}
+Shardfold Evaluation Binary v1.2.3 — Confidential Trade Secret. Reverse engineering prohibited.
+{"original_bytes":1062975744,"compressed_bytes":789229433,"ratio_pct":74.247}
+{"tool": "shardfold", "phase": "compress", "argv": ["shardfold-eval", "compress", "qwen-fp8.safetensors", "compressed"]}
+Shardfold Evaluation Binary v1.2.3 — Confidential Trade Secret. Reverse engineering prohibited.
+{"original_bytes":1062975744,"compressed_bytes":789229433,"ratio_pct":74.247}
+{"tool": "shardfold", "phase": "decompress", "argv": ["shardfold-eval", "decompress", "compressed", "restored.safetensors"]}
+Shardfold Evaluation Binary v1.2.3 — Confidential Trade Secret. Reverse engineering prohibited.
+{"original_bytes":1062975744,"compressed_bytes":789229433,"ratio_pct":74.247}
+{"tool": "shardfold", "phase": "compress", "argv": ["shardfold-eval", "compress", "qwen-fp8.safetensors", "compressed"]}
+Shardfold Evaluation Binary v1.2.3 — Confidential Trade Secret. Reverse engineering prohibited.
+{"original_bytes":1062975744,"compressed_bytes":789229433,"ratio_pct":74.247}
+{"tool": "shardfold", "phase": "decompress", "argv": ["shardfold-eval", "decompress", "compressed", "restored.safetensors"]}
+Shardfold Evaluation Binary v1.2.3 — Confidential Trade Secret. Reverse engineering prohibited.
+{"original_bytes":1062975744,"compressed_bytes":789229433,"ratio_pct":74.247}
+{"tool": "shardfold", "phase": "compress", "argv": ["shardfold-eval", "compress", "qwen-fp8.safetensors", "compressed"]}
+Shardfold Evaluation Binary v1.2.3 — Confidential Trade Secret. Reverse engineering prohibited.
+{"original_bytes":1062975744,"compressed_bytes":789229433,"ratio_pct":74.247}
+{"tool": "shardfold", "phase": "decompress", "argv": ["shardfold-eval", "decompress", "compressed", "restored.safetensors"]}
+Shardfold Evaluation Binary v1.2.3 — Confidential Trade Secret. Reverse engineering prohibited.
+{"original_bytes":1062975744,"compressed_bytes":789229433,"ratio_pct":74.247}
+{"tool": "shardfold", "phase": "compress", "argv": ["shardfold-eval", "compress", "qwen-fp8.safetensors", "compressed"]}
+Shardfold Evaluation Binary v1.2.3 — Confidential Trade Secret. Reverse engineering prohibited.
+{"original_bytes":1062975744,"compressed_bytes":789229433,"ratio_pct":74.247}
+{"tool": "shardfold", "phase": "decompress", "argv": ["shardfold-eval", "decompress", "compressed", "restored.safetensors"]}
+Shardfold Evaluation Binary v1.2.3 — Confidential Trade Secret. Reverse engineering prohibited.
+{"original_bytes":1062975744,"compressed_bytes":789229433,"ratio_pct":74.247}

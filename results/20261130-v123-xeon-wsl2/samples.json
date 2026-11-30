@@ -1,0 +1,1532 @@
+[
+  {
+    "model": "smol",
+    "tool": "lz4-1",
+    "iteration": 0,
+    "original_bytes": 269060552,
+    "compressed_bytes": 269041118,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 0.2709114250001221,
+      "peak_rss_bytes": 207663104
+    },
+    "decompress": {
+      "seconds": 0.29269002699993507,
+      "peak_rss_bytes": 30965760
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "zstd-19",
+    "iteration": 0,
+    "original_bytes": 269060552,
+    "compressed_bytes": 203790254,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 29.84783622100008,
+      "peak_rss_bytes": 1240236032
+    },
+    "decompress": {
+      "seconds": 1.6259610409999823,
+      "peak_rss_bytes": 12615680
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "zstd-3",
+    "iteration": 0,
+    "original_bytes": 269060552,
+    "compressed_bytes": 210452790,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 0.3620654090000244,
+      "peak_rss_bytes": 226852864
+    },
+    "decompress": {
+      "seconds": 0.4859389650000594,
+      "peak_rss_bytes": 6422528
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "zipnn",
+    "iteration": 0,
+    "original_bytes": 269060552,
+    "compressed_bytes": 179418148,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 0.5922532110000702,
+      "peak_rss_bytes": 1125593088
+    },
+    "decompress": {
+      "seconds": 0.4075374760000159,
+      "peak_rss_bytes": 680607744
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "shardfold",
+    "iteration": 0,
+    "original_bytes": 269060552,
+    "compressed_bytes": 178816773,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 0.33454696199987666,
+      "peak_rss_bytes": 635400192
+    },
+    "decompress": {
+      "seconds": 0.2356028100000458,
+      "peak_rss_bytes": 196804608
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "shardfold",
+    "iteration": 1,
+    "original_bytes": 269060552,
+    "compressed_bytes": 178816773,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 0.3055313009999736,
+      "peak_rss_bytes": 636227584
+    },
+    "decompress": {
+      "seconds": 0.24061940100000356,
+      "peak_rss_bytes": 196804608
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "zstd-3",
+    "iteration": 1,
+    "original_bytes": 269060552,
+    "compressed_bytes": 210452790,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 0.36144170200009285,
+      "peak_rss_bytes": 220200960
+    },
+    "decompress": {
+      "seconds": 0.4835532019999391,
+      "peak_rss_bytes": 6422528
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "zstd-19",
+    "iteration": 1,
+    "original_bytes": 269060552,
+    "compressed_bytes": 203790254,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 28.76473470399992,
+      "peak_rss_bytes": 1240694784
+    },
+    "decompress": {
+      "seconds": 1.576504598999918,
+      "peak_rss_bytes": 12615680
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "lz4-1",
+    "iteration": 1,
+    "original_bytes": 269060552,
+    "compressed_bytes": 269041118,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 0.24000240000009398,
+      "peak_rss_bytes": 173318144
+    },
+    "decompress": {
+      "seconds": 0.24688359900005707,
+      "peak_rss_bytes": 30965760
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "zipnn",
+    "iteration": 1,
+    "original_bytes": 269060552,
+    "compressed_bytes": 179418148,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 0.6238241990001825,
+      "peak_rss_bytes": 1127653376
+    },
+    "decompress": {
+      "seconds": 0.40901639899993825,
+      "peak_rss_bytes": 681058304
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "zstd-3",
+    "iteration": 2,
+    "original_bytes": 269060552,
+    "compressed_bytes": 210452790,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 0.3431058989999656,
+      "peak_rss_bytes": 219742208
+    },
+    "decompress": {
+      "seconds": 0.4943442989999767,
+      "peak_rss_bytes": 6422528
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "lz4-1",
+    "iteration": 2,
+    "original_bytes": 269060552,
+    "compressed_bytes": 269041118,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 0.2363151999998081,
+      "peak_rss_bytes": 168845312
+    },
+    "decompress": {
+      "seconds": 0.24374949899993226,
+      "peak_rss_bytes": 30736384
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "shardfold",
+    "iteration": 2,
+    "original_bytes": 269060552,
+    "compressed_bytes": 178816773,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 0.31821649900007287,
+      "peak_rss_bytes": 638427136
+    },
+    "decompress": {
+      "seconds": 0.218749599000148,
+      "peak_rss_bytes": 196804608
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "zstd-19",
+    "iteration": 2,
+    "original_bytes": 269060552,
+    "compressed_bytes": 203790254,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 29.0207679130001,
+      "peak_rss_bytes": 1240006656
+    },
+    "decompress": {
+      "seconds": 1.5721792120000373,
+      "peak_rss_bytes": 12615680
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "zipnn",
+    "iteration": 2,
+    "original_bytes": 269060552,
+    "compressed_bytes": 179418148,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 0.5845927850000407,
+      "peak_rss_bytes": 1125855232
+    },
+    "decompress": {
+      "seconds": 0.3611240899999757,
+      "peak_rss_bytes": 680833024
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "zstd-19",
+    "iteration": 3,
+    "original_bytes": 269060552,
+    "compressed_bytes": 203790254,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 29.291761811000015,
+      "peak_rss_bytes": 1240236032
+    },
+    "decompress": {
+      "seconds": 1.6336740719998488,
+      "peak_rss_bytes": 12615680
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "zstd-3",
+    "iteration": 3,
+    "original_bytes": 269060552,
+    "compressed_bytes": 210452790,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 0.3502044939998541,
+      "peak_rss_bytes": 226623488
+    },
+    "decompress": {
+      "seconds": 0.4914312920000157,
+      "peak_rss_bytes": 6422528
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "lz4-1",
+    "iteration": 3,
+    "original_bytes": 269060552,
+    "compressed_bytes": 269041118,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 0.23537449600007676,
+      "peak_rss_bytes": 173211648
+    },
+    "decompress": {
+      "seconds": 0.25060249599982853,
+      "peak_rss_bytes": 30736384
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "shardfold",
+    "iteration": 3,
+    "original_bytes": 269060552,
+    "compressed_bytes": 178816773,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 0.3233862949998638,
+      "peak_rss_bytes": 635686912
+    },
+    "decompress": {
+      "seconds": 0.23734089599997787,
+      "peak_rss_bytes": 196804608
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "zipnn",
+    "iteration": 3,
+    "original_bytes": 269060552,
+    "compressed_bytes": 179418148,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 0.6316670890000751,
+      "peak_rss_bytes": 1129263104
+    },
+    "decompress": {
+      "seconds": 0.39964319399996384,
+      "peak_rss_bytes": 676474880
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "zipnn",
+    "iteration": 4,
+    "original_bytes": 269060552,
+    "compressed_bytes": 179418148,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 0.6070397920000232,
+      "peak_rss_bytes": 1129574400
+    },
+    "decompress": {
+      "seconds": 0.3748162939998565,
+      "peak_rss_bytes": 680833024
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "shardfold",
+    "iteration": 4,
+    "original_bytes": 269060552,
+    "compressed_bytes": 178816773,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 0.3007248960000197,
+      "peak_rss_bytes": 636665856
+    },
+    "decompress": {
+      "seconds": 0.24705169699996077,
+      "peak_rss_bytes": 196575232
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "lz4-1",
+    "iteration": 4,
+    "original_bytes": 269060552,
+    "compressed_bytes": 269041118,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 0.2331741969999257,
+      "peak_rss_bytes": 157310976
+    },
+    "decompress": {
+      "seconds": 0.24345359700009794,
+      "peak_rss_bytes": 30736384
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "zstd-19",
+    "iteration": 4,
+    "original_bytes": 269060552,
+    "compressed_bytes": 203790254,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 28.877470182000025,
+      "peak_rss_bytes": 1240006656
+    },
+    "decompress": {
+      "seconds": 1.6303355779998583,
+      "peak_rss_bytes": 12845056
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "zstd-3",
+    "iteration": 4,
+    "original_bytes": 269060552,
+    "compressed_bytes": 210452790,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 0.35674209500007237,
+      "peak_rss_bytes": 219971584
+    },
+    "decompress": {
+      "seconds": 0.49777929300012147,
+      "peak_rss_bytes": 6651904
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "zstd-19",
+    "iteration": 5,
+    "original_bytes": 269060552,
+    "compressed_bytes": 203790254,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 29.186298910999994,
+      "peak_rss_bytes": 1240236032
+    },
+    "decompress": {
+      "seconds": 1.60641317600016,
+      "peak_rss_bytes": 12615680
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "lz4-1",
+    "iteration": 5,
+    "original_bytes": 269060552,
+    "compressed_bytes": 269041118,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 0.23595799700001407,
+      "peak_rss_bytes": 174514176
+    },
+    "decompress": {
+      "seconds": 0.24911899600010656,
+      "peak_rss_bytes": 30965760
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "shardfold",
+    "iteration": 5,
+    "original_bytes": 269060552,
+    "compressed_bytes": 178816773,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 0.31554819600000883,
+      "peak_rss_bytes": 634875904
+    },
+    "decompress": {
+      "seconds": 0.22749409700008982,
+      "peak_rss_bytes": 196804608
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "zstd-3",
+    "iteration": 5,
+    "original_bytes": 269060552,
+    "compressed_bytes": 210452790,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 0.3401108949999525,
+      "peak_rss_bytes": 219971584
+    },
+    "decompress": {
+      "seconds": 0.5008490929999425,
+      "peak_rss_bytes": 6651904
+    }
+  },
+  {
+    "model": "smol",
+    "tool": "zipnn",
+    "iteration": 5,
+    "original_bytes": 269060552,
+    "compressed_bytes": 179418148,
+    "source_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "restored_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+    "compress": {
+      "seconds": 0.5997838929999944,
+      "peak_rss_bytes": 1129652224
+    },
+    "decompress": {
+      "seconds": 0.3811711959999684,
+      "peak_rss_bytes": 680603648
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "zstd-19",
+    "iteration": 0,
+    "original_bytes": 988097824,
+    "compressed_bytes": 749791174,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 94.92732937900018,
+      "peak_rss_bytes": 1884094464
+    },
+    "decompress": {
+      "seconds": 5.684932132000085,
+      "peak_rss_bytes": 12615680
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "zipnn",
+    "iteration": 0,
+    "original_bytes": 988097824,
+    "compressed_bytes": 658274365,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 3.3367962830000124,
+      "peak_rss_bytes": 3534036992
+    },
+    "decompress": {
+      "seconds": 2.9867175990000305,
+      "peak_rss_bytes": 1878872064
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "lz4-1",
+    "iteration": 0,
+    "original_bytes": 988097824,
+    "compressed_bytes": 985494934,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 0.9262880310000128,
+      "peak_rss_bytes": 252690432
+    },
+    "decompress": {
+      "seconds": 1.3855464569999185,
+      "peak_rss_bytes": 35094528
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "zstd-3",
+    "iteration": 0,
+    "original_bytes": 988097824,
+    "compressed_bytes": 769017547,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 0.9934768969999368,
+      "peak_rss_bytes": 226623488
+    },
+    "decompress": {
+      "seconds": 1.6566992279999795,
+      "peak_rss_bytes": 7569408
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "shardfold",
+    "iteration": 0,
+    "original_bytes": 988097824,
+    "compressed_bytes": 656191160,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 1.162588370000094,
+      "peak_rss_bytes": 2314932224
+    },
+    "decompress": {
+      "seconds": 1.2487297679999756,
+      "peak_rss_bytes": 678035456
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "zstd-3",
+    "iteration": 1,
+    "original_bytes": 988097824,
+    "compressed_bytes": 769017547,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 1.1087823620000563,
+      "peak_rss_bytes": 226852864
+    },
+    "decompress": {
+      "seconds": 1.725986063000164,
+      "peak_rss_bytes": 7569408
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "zipnn",
+    "iteration": 1,
+    "original_bytes": 988097824,
+    "compressed_bytes": 658274365,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 3.6965377389999503,
+      "peak_rss_bytes": 3524300800
+    },
+    "decompress": {
+      "seconds": 2.917018596999924,
+      "peak_rss_bytes": 1879089152
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "shardfold",
+    "iteration": 1,
+    "original_bytes": 988097824,
+    "compressed_bytes": 656191160,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 1.3058968679999907,
+      "peak_rss_bytes": 2316455936
+    },
+    "decompress": {
+      "seconds": 1.3049270120000074,
+      "peak_rss_bytes": 678264832
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "zstd-19",
+    "iteration": 1,
+    "original_bytes": 988097824,
+    "compressed_bytes": 749791174,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 94.39898900599997,
+      "peak_rss_bytes": 1884094464
+    },
+    "decompress": {
+      "seconds": 5.544283282000151,
+      "peak_rss_bytes": 12845056
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "lz4-1",
+    "iteration": 1,
+    "original_bytes": 988097824,
+    "compressed_bytes": 985494934,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 0.9780126669998026,
+      "peak_rss_bytes": 282587136
+    },
+    "decompress": {
+      "seconds": 1.620957442999952,
+      "peak_rss_bytes": 35323904
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "zipnn",
+    "iteration": 2,
+    "original_bytes": 988097824,
+    "compressed_bytes": 658274365,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 2.748987941999985,
+      "peak_rss_bytes": 3530838016
+    },
+    "decompress": {
+      "seconds": 2.1355896609998126,
+      "peak_rss_bytes": 1878638592
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "zstd-3",
+    "iteration": 2,
+    "original_bytes": 988097824,
+    "compressed_bytes": 769017547,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 1.0127576759998647,
+      "peak_rss_bytes": 220659712
+    },
+    "decompress": {
+      "seconds": 1.9296031379999476,
+      "peak_rss_bytes": 7340032
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "lz4-1",
+    "iteration": 2,
+    "original_bytes": 988097824,
+    "compressed_bytes": 985494934,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 0.8516265969999495,
+      "peak_rss_bytes": 285929472
+    },
+    "decompress": {
+      "seconds": 4.409186847000001,
+      "peak_rss_bytes": 35094528
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "zstd-19",
+    "iteration": 2,
+    "original_bytes": 988097824,
+    "compressed_bytes": 749791174,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 94.31021061899992,
+      "peak_rss_bytes": 1884323840
+    },
+    "decompress": {
+      "seconds": 5.667269359999864,
+      "peak_rss_bytes": 13074432
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "shardfold",
+    "iteration": 2,
+    "original_bytes": 988097824,
+    "compressed_bytes": 656191160,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 1.1544602769999983,
+      "peak_rss_bytes": 2315079680
+    },
+    "decompress": {
+      "seconds": 1.2731862850000653,
+      "peak_rss_bytes": 677806080
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "shardfold",
+    "iteration": 3,
+    "original_bytes": 988097824,
+    "compressed_bytes": 656191160,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 1.1485230769999362,
+      "peak_rss_bytes": 2310496256
+    },
+    "decompress": {
+      "seconds": 1.0836687800001528,
+      "peak_rss_bytes": 677576704
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "lz4-1",
+    "iteration": 3,
+    "original_bytes": 988097824,
+    "compressed_bytes": 985494934,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 0.8406613780002772,
+      "peak_rss_bytes": 269668352
+    },
+    "decompress": {
+      "seconds": 4.40335684899992,
+      "peak_rss_bytes": 35323904
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "zipnn",
+    "iteration": 3,
+    "original_bytes": 988097824,
+    "compressed_bytes": 658274365,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 3.2809704679998504,
+      "peak_rss_bytes": 3523330048
+    },
+    "decompress": {
+      "seconds": 4.616131732999747,
+      "peak_rss_bytes": 1878626304
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "zstd-19",
+    "iteration": 3,
+    "original_bytes": 988097824,
+    "compressed_bytes": 749791174,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 93.96434603700027,
+      "peak_rss_bytes": 1884323840
+    },
+    "decompress": {
+      "seconds": 5.7121255900001415,
+      "peak_rss_bytes": 12615680
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "zstd-3",
+    "iteration": 3,
+    "original_bytes": 988097824,
+    "compressed_bytes": 769017547,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 1.0996386150000035,
+      "peak_rss_bytes": 220430336
+    },
+    "decompress": {
+      "seconds": 1.7350439549995826,
+      "peak_rss_bytes": 7340032
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "zipnn",
+    "iteration": 4,
+    "original_bytes": 988097824,
+    "compressed_bytes": 658274365,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 3.000362178999694,
+      "peak_rss_bytes": 3527614464
+    },
+    "decompress": {
+      "seconds": 3.458648456999981,
+      "peak_rss_bytes": 1878405120
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "zstd-19",
+    "iteration": 4,
+    "original_bytes": 988097824,
+    "compressed_bytes": 749791174,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 96.6079166720001,
+      "peak_rss_bytes": 1884553216
+    },
+    "decompress": {
+      "seconds": 5.580088670999885,
+      "peak_rss_bytes": 12615680
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "zstd-3",
+    "iteration": 4,
+    "original_bytes": 988097824,
+    "compressed_bytes": 769017547,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 0.9943471530000352,
+      "peak_rss_bytes": 226852864
+    },
+    "decompress": {
+      "seconds": 1.6697970560003341,
+      "peak_rss_bytes": 7340032
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "shardfold",
+    "iteration": 4,
+    "original_bytes": 988097824,
+    "compressed_bytes": 656191160,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 1.122265994999907,
+      "peak_rss_bytes": 2316140544
+    },
+    "decompress": {
+      "seconds": 1.2266819859996758,
+      "peak_rss_bytes": 678035456
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "lz4-1",
+    "iteration": 4,
+    "original_bytes": 988097824,
+    "compressed_bytes": 985494934,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 0.9172822299997279,
+      "peak_rss_bytes": 263356416
+    },
+    "decompress": {
+      "seconds": 3.1695531200002733,
+      "peak_rss_bytes": 35323904
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "zstd-19",
+    "iteration": 5,
+    "original_bytes": 988097824,
+    "compressed_bytes": 749791174,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 95.71962235799992,
+      "peak_rss_bytes": 1884094464
+    },
+    "decompress": {
+      "seconds": 5.6157868329996745,
+      "peak_rss_bytes": 12845056
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "lz4-1",
+    "iteration": 5,
+    "original_bytes": 988097824,
+    "compressed_bytes": 985494934,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 0.9092414879996795,
+      "peak_rss_bytes": 252342272
+    },
+    "decompress": {
+      "seconds": 1.4286263960002543,
+      "peak_rss_bytes": 35323904
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "zipnn",
+    "iteration": 5,
+    "original_bytes": 988097824,
+    "compressed_bytes": 658274365,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 3.617361646000063,
+      "peak_rss_bytes": 3513499648
+    },
+    "decompress": {
+      "seconds": 2.2962090129999524,
+      "peak_rss_bytes": 1878638592
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "zstd-3",
+    "iteration": 5,
+    "original_bytes": 988097824,
+    "compressed_bytes": 769017547,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 1.2008949279997978,
+      "peak_rss_bytes": 233275392
+    },
+    "decompress": {
+      "seconds": 1.6986714639997444,
+      "peak_rss_bytes": 7569408
+    }
+  },
+  {
+    "model": "qwen-bf16",
+    "tool": "shardfold",
+    "iteration": 5,
+    "original_bytes": 988097824,
+    "compressed_bytes": 656191160,
+    "source_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "restored_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+    "compress": {
+      "seconds": 1.2093256760003896,
+      "peak_rss_bytes": 2313166848
+    },
+    "decompress": {
+      "seconds": 1.2071627750001426,
+      "peak_rss_bytes": 677806080
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "zstd-19",
+    "iteration": 0,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 834968187,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 87.40989382599992,
+      "peak_rss_bytes": 1914830848
+    },
+    "decompress": {
+      "seconds": 5.453763030000118,
+      "peak_rss_bytes": 13533184
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "zstd-3",
+    "iteration": 0,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 850451275,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 1.1298931329997686,
+      "peak_rss_bytes": 232357888
+    },
+    "decompress": {
+      "seconds": 1.8456662899998264,
+      "peak_rss_bytes": 7340032
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "shardfold",
+    "iteration": 0,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 789229433,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 1.3143040219997602,
+      "peak_rss_bytes": 2657861632
+    },
+    "decompress": {
+      "seconds": 1.0698481280001033,
+      "peak_rss_bytes": 808091648
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "zipnn",
+    "iteration": 0,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 855574187,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 3.936391609000111,
+      "peak_rss_bytes": 4100149248
+    },
+    "decompress": {
+      "seconds": 2.4937941620000856,
+      "peak_rss_bytes": 2151591936
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "lz4-1",
+    "iteration": 0,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 1060847099,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 0.9370714819997374,
+      "peak_rss_bytes": 307404800
+    },
+    "decompress": {
+      "seconds": 2.670428333000018,
+      "peak_rss_bytes": 35323904
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "lz4-1",
+    "iteration": 1,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 1060847099,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 0.8806134910000765,
+      "peak_rss_bytes": 261459968
+    },
+    "decompress": {
+      "seconds": 5.058228718000009,
+      "peak_rss_bytes": 35323904
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "zstd-19",
+    "iteration": 1,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 834968187,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 87.70123497799977,
+      "peak_rss_bytes": 1914372096
+    },
+    "decompress": {
+      "seconds": 4.708327183000165,
+      "peak_rss_bytes": 13074432
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "zstd-3",
+    "iteration": 1,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 850451275,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 1.1325427010001476,
+      "peak_rss_bytes": 233046016
+    },
+    "decompress": {
+      "seconds": 1.7962528030002431,
+      "peak_rss_bytes": 7340032
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "zipnn",
+    "iteration": 1,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 855574187,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 3.1930701020000924,
+      "peak_rss_bytes": 4090957824
+    },
+    "decompress": {
+      "seconds": 3.6561917379999613,
+      "peak_rss_bytes": 2151178240
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "shardfold",
+    "iteration": 1,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 789229433,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 1.3226517570001306,
+      "peak_rss_bytes": 2653818880
+    },
+    "decompress": {
+      "seconds": 3.2836224259999653,
+      "peak_rss_bytes": 807632896
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "lz4-1",
+    "iteration": 2,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 1060847099,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 1.6941097650000074,
+      "peak_rss_bytes": 293384192
+    },
+    "decompress": {
+      "seconds": 2.0910070340000004,
+      "peak_rss_bytes": 35323904
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "shardfold",
+    "iteration": 2,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 789229433,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 1.299610494999996,
+      "peak_rss_bytes": 2656915456
+    },
+    "decompress": {
+      "seconds": 1.3767633890000042,
+      "peak_rss_bytes": 807862272
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "zstd-3",
+    "iteration": 2,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 850451275,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 1.1595061879999946,
+      "peak_rss_bytes": 232128512
+    },
+    "decompress": {
+      "seconds": 2.1554747899999995,
+      "peak_rss_bytes": 7569408
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "zstd-19",
+    "iteration": 2,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 834968187,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 88.816772262,
+      "peak_rss_bytes": 1915289600
+    },
+    "decompress": {
+      "seconds": 5.373530377000009,
+      "peak_rss_bytes": 13533184
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "zipnn",
+    "iteration": 2,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 855574187,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 8.00028882700002,
+      "peak_rss_bytes": 4071473152
+    },
+    "decompress": {
+      "seconds": 7.764328771999999,
+      "peak_rss_bytes": 2150678528
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "zstd-19",
+    "iteration": 3,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 834968187,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 91.78369360799996,
+      "peak_rss_bytes": 1914601472
+    },
+    "decompress": {
+      "seconds": 5.30442773499999,
+      "peak_rss_bytes": 13533184
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "zstd-3",
+    "iteration": 3,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 850451275,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 2.456513388000019,
+      "peak_rss_bytes": 218136576
+    },
+    "decompress": {
+      "seconds": 1.8064922650000312,
+      "peak_rss_bytes": 7569408
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "lz4-1",
+    "iteration": 3,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 1060847099,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 0.9447561930000461,
+      "peak_rss_bytes": 277143552
+    },
+    "decompress": {
+      "seconds": 1.8435012820000338,
+      "peak_rss_bytes": 35094528
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "zipnn",
+    "iteration": 3,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 855574187,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 4.55206161000001,
+      "peak_rss_bytes": 4098777088
+    },
+    "decompress": {
+      "seconds": 3.7339056669999877,
+      "peak_rss_bytes": 2151362560
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "shardfold",
+    "iteration": 3,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 789229433,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 1.6067969270000049,
+      "peak_rss_bytes": 2658312192
+    },
+    "decompress": {
+      "seconds": 1.2640364210000143,
+      "peak_rss_bytes": 807632896
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "zstd-19",
+    "iteration": 4,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 834968187,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 90.07107761499998,
+      "peak_rss_bytes": 1914830848
+    },
+    "decompress": {
+      "seconds": 6.118269327999997,
+      "peak_rss_bytes": 13762560
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "shardfold",
+    "iteration": 4,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 789229433,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 1.3637492789999897,
+      "peak_rss_bytes": 2656555008
+    },
+    "decompress": {
+      "seconds": 1.548831330999974,
+      "peak_rss_bytes": 807632896
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "zstd-3",
+    "iteration": 4,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 850451275,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 1.0177807470000175,
+      "peak_rss_bytes": 232587264
+    },
+    "decompress": {
+      "seconds": 1.8540721329999883,
+      "peak_rss_bytes": 7798784
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "zipnn",
+    "iteration": 4,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 855574187,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 4.849027932000013,
+      "peak_rss_bytes": 4098531328
+    },
+    "decompress": {
+      "seconds": 4.282365180000056,
+      "peak_rss_bytes": 2151133184
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "lz4-1",
+    "iteration": 4,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 1060847099,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 1.490865101000054,
+      "peak_rss_bytes": 273604608
+    },
+    "decompress": {
+      "seconds": 1.7851739830000497,
+      "peak_rss_bytes": 35323904
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "lz4-1",
+    "iteration": 5,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 1060847099,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 0.9142564459999676,
+      "peak_rss_bytes": 302796800
+    },
+    "decompress": {
+      "seconds": 1.9412804970000934,
+      "peak_rss_bytes": 34865152
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "zstd-19",
+    "iteration": 5,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 834968187,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 89.94917470099995,
+      "peak_rss_bytes": 1915060224
+    },
+    "decompress": {
+      "seconds": 4.944444890999989,
+      "peak_rss_bytes": 13303808
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "zipnn",
+    "iteration": 5,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 855574187,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 5.368143270000019,
+      "peak_rss_bytes": 4100128768
+    },
+    "decompress": {
+      "seconds": 3.7693880620000755,
+      "peak_rss_bytes": 2151129088
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "zstd-3",
+    "iteration": 5,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 850451275,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 2.184688000000051,
+      "peak_rss_bytes": 229146624
+    },
+    "decompress": {
+      "seconds": 2.2823146990000396,
+      "peak_rss_bytes": 7340032
+    }
+  },
+  {
+    "model": "qwen-fp8",
+    "tool": "shardfold",
+    "iteration": 5,
+    "original_bytes": 1062975744,
+    "compressed_bytes": 789229433,
+    "source_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "restored_sha256": "0ea0df1b2e16e0039d33f7381a47a157735963ac201e9dc4780be174a2283510",
+    "compress": {
+      "seconds": 1.3924598639999886,
+      "peak_rss_bytes": 2654879744
+    },
+    "decompress": {
+      "seconds": 1.3241568360000429,
+      "peak_rss_bytes": 807862272
+    }
+  }
+]

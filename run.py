@@ -28,7 +28,9 @@ import psutil
 ROOT = Path(__file__).resolve().parent
 TOOLS = ("shardfold", "zipnn", "zstd-3", "zstd-19", "lz4-1")
 BLOCK = 8 * 1024**2
-RELEASE_VERSION = "1.2.2"
+RELEASE_VERSION = "1.2.3"
+RELEASE_COMMIT = "87b90b13cf65171cc6f2789cb2010b6d16174656"
+ARCHIVE_SHA256 = "44e15e7399eb769b74a1e346718ee533f700f9d4a61eee8a4851af8402d72ad0"
 RELEASE_BASE = "https://shardfold.com/api/releases"
 ARCHIVE_NAME = f"shardfold-{RELEASE_VERSION}-linux-x86_64.tar.gz"
 CHECKSUM_NAME = f"shardfold-{RELEASE_VERSION}-SHA256SUMS.txt"
@@ -76,6 +78,8 @@ def verify_archive(archive, checksums):
     actual = digest(archive)
     if len(matches) != 1 or actual != matches[0].lower():
         raise ValueError("Linux release archive SHA-256 mismatch against SHA256SUMS.txt")
+    if actual != ARCHIVE_SHA256:
+        raise ValueError(f"Unexpected SHA-256 for the pinned v{RELEASE_VERSION} archive: {actual}")
     return actual
 
 
@@ -343,6 +347,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--cli", type=Path, help="Use a local official CLI instead of downloading the Linux release")
     parser.add_argument("--cli-sha256", help="SHA-256 of the executable supplied with --cli")
+    parser.add_argument("--release-archive", type=Path, help="Use a local official archive instead of downloading")
+    parser.add_argument("--checksums", type=Path, help="Official SHA256SUMS.txt for a local archive")
+    parser.add_argument("--image-id", help="Docker image ID to record in the environment")
     parser.add_argument("--cache", type=Path, default=ROOT / "cache")
     parser.add_argument("--results", type=Path, default=ROOT / "results")
     parser.add_argument("--run-id", default=datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ"))
@@ -358,18 +365,21 @@ def main():
         parser.error("Use at least five iterations, a positive worker count and a simple run ID")
     if (args.cli is None) != (args.cli_sha256 is None):
         parser.error("Supply --cli and --cli-sha256 together when using a local executable")
-    automatic_release = args.cli is None
-    if automatic_release and (platform.system() != "Linux" or platform.machine() != "x86_64"):
-        parser.error("Automatic release download requires x86-64 Linux. Use Docker or supply a verified --cli.")
+    if (args.release_archive is None) != (args.checksums is None) or (args.cli and args.release_archive):
+        parser.error("Supply --release-archive and --checksums together and omit --cli")
+    packaged_release = args.cli is None
+    if packaged_release and (platform.system() != "Linux" or platform.machine() != "x86_64"):
+        parser.error("The official Linux package requires x86-64 Linux. Use Docker or supply a verified --cli.")
     with ExitStack() as resources:
         archive_hash = None
-        if automatic_release:
-            release, archive_hash = prepare_release(resources)
+        release = None
+        if packaged_release:
+            release, archive_hash = prepare_release(resources, archive=args.release_archive, checksums=args.checksums)
             args.cli = release / "bin/shardfold-eval"
         else:
             args.cli = args.cli.resolve(strict=True)
         cli_hash = digest(args.cli)
-        if not automatic_release and cli_hash != args.cli_sha256.lower():
+        if not packaged_release and cli_hash != args.cli_sha256.lower():
             parser.error(f"ShardFold executable SHA-256 mismatch: {cli_hash}")
         version_probe = probe(str(args.cli), "--version")
         release_banner = "\n".join(version_probe.get(key, "") for key in ("stdout", "stderr")).strip()
@@ -379,10 +389,10 @@ def main():
         if version_probe.get("exit_code") not in (0, 1) or not match:
             parser.error(f"ShardFold executable version check failed: {version_probe}")
         print(f"ShardFold v{match[1]} executable: SHA-256 PASS ({cli_hash})", flush=True)
-        run_benchmark(args, parser, release_banner, match[1], cli_hash, archive_hash)
+        run_benchmark(args, parser, release_banner, match[1], cli_hash, archive_hash, release)
 
 
-def run_benchmark(args, parser, release_banner, release_version, cli_hash, archive_hash):
+def run_benchmark(args, parser, release_banner, release_version, cli_hash, archive_hash, release):
     args.cuda_bin = args.cuda_bin.resolve(strict=True) if args.cuda_bin else None
     args.cache = args.cache.resolve()
     args.cache.mkdir(parents=True, exist_ok=True)
@@ -406,6 +416,12 @@ def run_benchmark(args, parser, release_banner, release_version, cli_hash, archi
     run_dir = args.results / args.run_id
     run_dir.mkdir(parents=True, exist_ok=False)
     metadata = environment(args, release_banner, release_version, cli_hash, archive_hash, cpu_ids)
+    if release is not None:
+        metadata.update(shardfold_release_commit=RELEASE_COMMIT,
+                        shardfold_library_sha256=digest(release / "lib/libshardfold.so"),
+                        shardfold_header_sha256=digest(release / "include/shardfold.h"))
+    metadata.update(status="running", container_image_id=args.image_id,
+                    harness_sha256=digest(Path(__file__)), model_manifest_sha256=digest(ROOT / "models.json"))
     json_file(run_dir / "environment.json", metadata)
     samples = []
     manifest = []
@@ -442,6 +458,8 @@ def run_benchmark(args, parser, release_banner, release_version, cli_hash, archi
         writer.writeheader()
         writer.writerows(rows)
     json_file(run_dir / "summary.json", rows)
+    metadata.update(status="complete", measured_combinations=len(rows))
+    json_file(run_dir / "environment.json", metadata)
 
 
 if __name__ == "__main__":

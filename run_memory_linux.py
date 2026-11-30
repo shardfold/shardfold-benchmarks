@@ -1,4 +1,4 @@
-"""Benchmark the official v1.2.2 Linux decoders without writing restored files."""
+"""Benchmark the official v1.2.3 Linux decoders without writing restored files."""
 
 import argparse
 import csv
@@ -21,7 +21,7 @@ from contextlib import ExitStack
 
 import psutil
 
-from run import (RELEASE_VERSION, ROOT, TOOLS, checkpoint, digest, json_file, native_versions,
+from run import (RELEASE_COMMIT, RELEASE_VERSION, ROOT, TOOLS, checkpoint, digest, json_file, native_versions,
                  prefetch, prepare_release, select_cpus)
 
 
@@ -52,7 +52,7 @@ def zip_codec(dtype):
     return ZipNN(input_format="byte", method="AUTO", bytearray_dtype=dtype, threads=len(os.sched_getaffinity(0)))
 
 
-def stage(tool, source, payload, dtype, cli):
+def stage(tool, source, payload, dtype, cli, log):
     if tool in ("shardfold", "shardfold-ram"):
         command = [str(cli), "compress", str(source), str(payload)]
     elif tool == "zipnn":
@@ -61,7 +61,10 @@ def stage(tool, source, payload, dtype, cli):
         name, level = tool.split("-")
         command = [name, "-q", "-z", f"-{level}", f"-T{len(os.sched_getaffinity(0))}", str(source)]
         command += ["-o", str(payload)] if name == "zstd" else [str(payload)]
-    subprocess.run(command, check=True, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL)
+    argv = [Path(arg).name if Path(arg).is_absolute() else arg for arg in command]
+    log.write(json.dumps({"phase": "stage", "argv": argv}) + "\n")
+    log.flush()
+    subprocess.run(command, check=True, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=log)
 
 
 def decoder(tool, library, payload, size, dtype):
@@ -172,12 +175,14 @@ def decode_worker(tool, library, payload, size, dtype, expected):
                           "gb_s": size / elapsed}), flush=True)
 
 
-def measure(model, tool, library, payload):
+def measure(model, tool, library, payload, log):
     size = model["bytes"]
     compressed = payload.stat().st_size
     command = [sys.executable, __file__, "_decode", tool, str(library), str(payload), str(size),
                model["zipnn_dtype"], model["sha256"]]
-    with subprocess.Popen(command, stdin=subprocess.PIPE, stdout=subprocess.PIPE, text=True) as worker:
+    log.write(json.dumps({"phase": "decode", "route": ROUTES[tool]}) + "\n")
+    log.flush()
+    with subprocess.Popen(command, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=log, text=True) as worker:
         try:
             if worker.stdout.readline().strip() != "ready":
                 raise RuntimeError(f"{tool} decoder did not initialize")
@@ -198,6 +203,7 @@ def measure(model, tool, library, payload):
                               compressed_bytes=compressed, source_sha256=model["sha256"],
                               idle_process_threads=idle_threads, sampled_peak_process_threads=peak_threads)
                 samples.append(sample)
+                log.write(json.dumps(sample, ensure_ascii=False) + "\n")
             if worker.wait() != 0:
                 raise RuntimeError(f"{model['id']}/{tool} worker failed")
             return samples
@@ -285,6 +291,8 @@ def run_benchmark(args, cpus, mount, swap_limit, swap_used, release, release_sha
                           if line.startswith("model name")),
         "packages": packages, "native_libraries": libraries, "payload_preparation_cli_versions": native_versions(TOOLS),
         "shardfold_version": native_version, "shardfold_archive_sha256": release_sha256,
+        "shardfold_release_commit": RELEASE_COMMIT, "harness_sha256": digest(Path(__file__)),
+        "shared_harness_sha256": digest(ROOT / "run.py"), "model_manifest_sha256": digest(ROOT / "models.json"),
         "shardfold_cli_sha256": digest(cli), "shardfold_library_sha256": digest(library),
         "shardfold_header_sha256": digest(release / "include/shardfold.h"),
         "protocol": {"cpu_affinity": cpus, "rayon_num_threads": len(cpus), "shm_mount": mount,
@@ -315,8 +323,9 @@ def run_benchmark(args, cpus, mount, swap_limit, swap_used, release, release_sha
             print(f"{model['id']} / {tool}: staging and decoding", flush=True)
             with tempfile.TemporaryDirectory(dir=SHM, prefix="shardfold-") as scratch:
                 payload = Path(scratch) / f"{model['id']}.{extensions[tool]}"
-                stage(tool, source, payload, model["zipnn_dtype"], cli)
-                group = measure(model, tool, library, payload)
+                with (args.results / f"{model['id']}-{tool}.log").open("w", encoding="utf-8") as log:
+                    stage(tool, source, payload, model["zipnn_dtype"], cli, log)
+                    group = measure(model, tool, library, payload, log)
             samples.extend(group)
             row = summarize(group, len(cpus))
             rows.append(row)

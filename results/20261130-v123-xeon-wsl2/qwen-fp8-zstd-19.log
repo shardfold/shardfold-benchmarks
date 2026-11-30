@@ -1,0 +1,12 @@
+{"tool": "zstd-19", "phase": "compress", "argv": ["zstd", "-q", "-z", "-19", "-T12", "qwen-fp8.safetensors", "-o", "compressed"]}
+{"tool": "zstd-19", "phase": "decompress", "argv": ["zstd", "-q", "-d", "compressed", "-o", "restored.safetensors"]}
+{"tool": "zstd-19", "phase": "compress", "argv": ["zstd", "-q", "-z", "-19", "-T12", "qwen-fp8.safetensors", "-o", "compressed"]}
+{"tool": "zstd-19", "phase": "decompress", "argv": ["zstd", "-q", "-d", "compressed", "-o", "restored.safetensors"]}
+{"tool": "zstd-19", "phase": "compress", "argv": ["zstd", "-q", "-z", "-19", "-T12", "qwen-fp8.safetensors", "-o", "compressed"]}
+{"tool": "zstd-19", "phase": "decompress", "argv": ["zstd", "-q", "-d", "compressed", "-o", "restored.safetensors"]}
+{"tool": "zstd-19", "phase": "compress", "argv": ["zstd", "-q", "-z", "-19", "-T12", "qwen-fp8.safetensors", "-o", "compressed"]}
+{"tool": "zstd-19", "phase": "decompress", "argv": ["zstd", "-q", "-d", "compressed", "-o", "restored.safetensors"]}
+{"tool": "zstd-19", "phase": "compress", "argv": ["zstd", "-q", "-z", "-19", "-T12", "qwen-fp8.safetensors", "-o", "compressed"]}
+{"tool": "zstd-19", "phase": "decompress", "argv": ["zstd", "-q", "-d", "compressed", "-o", "restored.safetensors"]}
+{"tool": "zstd-19", "phase": "compress", "argv": ["zstd", "-q", "-z", "-19", "-T12", "qwen-fp8.safetensors", "-o", "compressed"]}
+{"tool": "zstd-19", "phase": "decompress", "argv": ["zstd", "-q", "-d", "compressed", "-o", "restored.safetensors"]}

@@ -1,0 +1,12 @@
+{"tool": "lz4-1", "phase": "compress", "argv": ["lz4", "-q", "-z", "-1", "-T12", "qwen-bf16.safetensors", "compressed"]}
+{"tool": "lz4-1", "phase": "decompress", "argv": ["lz4", "-q", "-d", "compressed", "restored.safetensors"]}
+{"tool": "lz4-1", "phase": "compress", "argv": ["lz4", "-q", "-z", "-1", "-T12", "qwen-bf16.safetensors", "compressed"]}
+{"tool": "lz4-1", "phase": "decompress", "argv": ["lz4", "-q", "-d", "compressed", "restored.safetensors"]}
+{"tool": "lz4-1", "phase": "compress", "argv": ["lz4", "-q", "-z", "-1", "-T12", "qwen-bf16.safetensors", "compressed"]}
+{"tool": "lz4-1", "phase": "decompress", "argv": ["lz4", "-q", "-d", "compressed", "restored.safetensors"]}
+{"tool": "lz4-1", "phase": "compress", "argv": ["lz4", "-q", "-z", "-1", "-T12", "qwen-bf16.safetensors", "compressed"]}
+{"tool": "lz4-1", "phase": "decompress", "argv": ["lz4", "-q", "-d", "compressed", "restored.safetensors"]}
+{"tool": "lz4-1", "phase": "compress", "argv": ["lz4", "-q", "-z", "-1", "-T12", "qwen-bf16.safetensors", "compressed"]}
+{"tool": "lz4-1", "phase": "decompress", "argv": ["lz4", "-q", "-d", "compressed", "restored.safetensors"]}
+{"tool": "lz4-1", "phase": "compress", "argv": ["lz4", "-q", "-z", "-1", "-T12", "qwen-bf16.safetensors", "compressed"]}
+{"tool": "lz4-1", "phase": "decompress", "argv": ["lz4", "-q", "-d", "compressed", "restored.safetensors"]}
