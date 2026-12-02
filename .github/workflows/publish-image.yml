@@ -1,0 +1,48 @@
+name: Publish benchmark image
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    tags: ['v*']
+    paths:
+      - Dockerfile
+      - requirements.lock
+      - prefetch.py
+      - quick_smoke.py
+      - repro_container.py
+      - .dockerignore
+      - .github/workflows/publish-image.yml
+
+permissions:
+  contents: read
+  packages: write
+
+concurrency:
+  group: publish-benchmark-image
+
+jobs:
+  publish:
+    if: github.repository == 'shardfold/shardfold-benchmarks'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          platforms: linux/amd64
+          push: true
+          tags: |
+            ghcr.io/shardfold/shardfold-benchmarks:v1.2.3
+            ghcr.io/shardfold/shardfold-benchmarks:latest
+          labels: |
+            org.opencontainers.image.source=https://github.com/shardfold/shardfold-benchmarks
+            org.opencontainers.image.revision=${{ github.sha }}

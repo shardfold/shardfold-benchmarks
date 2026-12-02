@@ -8,6 +8,7 @@ RUN apt-get update \
 RUN python -m venv /opt/bench
 ENV PATH="/opt/bench/bin:$PATH" \
     PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+ENV PYTHONUNBUFFERED=1 HF_HUB_ENABLE_HF_TRANSFER=1 HF_XET_CHUNK_CACHE_SIZE_BYTES=0
 WORKDIR /kit
 COPY requirements.lock .
 RUN pip install --no-cache-dir --no-deps 'torch==2.10.0+cpu' --index-url https://download.pytorch.org/whl/cpu \
@@ -15,5 +16,7 @@ RUN pip install --no-cache-dir --no-deps 'torch==2.10.0+cpu' --index-url https:/
     && pip check \
     && python -c "import zipnn, psutil"
 
-COPY run.py run_memory_linux.py models.json ./
+COPY run.py run_memory_linux.py models.json prefetch.py quick_smoke.py repro_container.py ./
+# Keep Hugging Face progress visible when Docker stdout/stderr are piped.
+ENV TQDM_POSITION=-1
 CMD ["python", "run_memory_linux.py", "--cache", "/bench/checkpoints", "--results", "/bench/results"]

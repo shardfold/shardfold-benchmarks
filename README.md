@@ -2,6 +2,114 @@
 
 Reproduction kit for the ShardFold v1.2.3 benchmarks on an Intel Xeon E5-2680 v4 under Docker/WSL2, with one hardware thread on each of 12 physical cores. The three SafeTensors checkpoints are pinned by revision, byte count, full-file SHA-256 and tensor dtype inventory. [Checkpoint manifest](models.json)
 
+## Quick Start (2-Minute Smoke Test)
+
+Start Docker in Linux container mode. Quick mode downloads the 257 MiB SmolLM2-135M checkpoint on the first run and performs one SHA-256-verified decode per codec route. Allow about two minutes with a ready image and a fast connection. Initial image downloads, local builds and slower connections can take longer.
+
+### Linux / macOS (Bash)
+
+```bash
+git clone --config core.autocrlf=false https://github.com/shardfold/shardfold-benchmarks.git
+cd shardfold-benchmarks
+./repro.sh --quick
+```
+
+### Windows (PowerShell 5.1+ or 7+)
+
+```powershell
+git clone --config core.autocrlf=false https://github.com/shardfold/shardfold-benchmarks.git
+cd shardfold-benchmarks
+.\repro.ps1 -Quick
+```
+
+The wrappers use the `linux/amd64` image tagged `v1.2.3` and build locally if the registry pull fails. Use `--build-local` or `-BuildLocal` to force a local build. Quick mode is the default. Its table and CSV are saved under `reproduction/quick/<run-id>/`. The named Docker volume `shardfold-hf-cache` keeps verified checkpoints between runs. If `HF_TOKEN` is set in your shell environment, the wrappers pass it through to the container.
+
+## Full Official Reproduction (v1.2.3 Audit)
+
+The published run used 12 distinct CPU cores and Linux x86-64. Allow at least 10 GiB of free Docker storage and 7 GiB of RAM for the container. The memory harness requires 4 GiB of free tmpfs at `/dev/shm` and disabled container swap. Full mode downloads about 2.2 GiB of checkpoints across all three models on an empty cache.
+
+```bash
+./repro.sh --full-memory
+./repro.sh --full-cli
+```
+
+```powershell
+.\repro.ps1 -FullMemory
+.\repro.ps1 -FullCli
+```
+
+The wrappers download the release assets to `release/` and verify the archive against `SHA256SUMS.txt` and the pinned v1.2.3 archive digest before starting the container. Results are written under `reproduction/full-memory/<run-id>/` or `reproduction/full-cli/<run-id>/`. The wrappers select up to 12 distinct cores for full runs and up to four for quick runs. Use `--workers N` or `-Workers N` to override and report the resulting affinity when comparing throughput.
+
+### Manual Docker commands (Bash)
+
+Run these commands from the repository root. Use a fresh output directory for each run. The optional `-e HF_TOKEN` forwards the environment variable by name. The container checks the release archive against the checksum manifest and the pinned digest before prefetching.
+
+```bash
+set -e
+base=https://shardfold.com/api/releases
+mkdir -p release reproduction
+out=$(mktemp -d "$PWD/reproduction/manual-memory.XXXXXX")
+curl -fL "$base/shardfold-1.2.3-SHA256SUMS.txt" -o release/SHA256SUMS.txt
+curl -fL "$base/shardfold-1.2.3-linux-x86_64.tar.gz" -o release/shardfold-1.2.3-linux-x86_64.tar.gz
+docker build --load --platform linux/amd64 -t shardfold-bench:repro .
+image_id=$(docker image inspect shardfold-bench:repro --format '{{.Id}}')
+docker run --rm --init --platform linux/amd64 --memory=7g --memory-swap=7g --shm-size=4g \
+  -e HF_TOKEN \
+  --mount type=volume,source=shardfold-hf-cache,target=/bench/checkpoints \
+  --mount "type=bind,source=$PWD/release,target=/release,readonly" \
+  --mount "type=bind,source=$out,target=/bench/results" \
+  "$image_id" python repro_container.py full-memory --workers 12 --image-id "$image_id"
+```
+
+### Manual Docker commands (PowerShell)
+
+```powershell
+$ErrorActionPreference = 'Stop'
+$base = 'https://shardfold.com/api/releases'
+$release = Join-Path $PWD 'release'
+$out = Join-Path $PWD ('reproduction/manual-memory-' + [guid]::NewGuid().ToString('N'))
+New-Item -ItemType Directory -Force -Path $release, $out | Out-Null
+Invoke-WebRequest -UseBasicParsing "$base/shardfold-1.2.3-SHA256SUMS.txt" -OutFile (Join-Path $release 'SHA256SUMS.txt')
+Invoke-WebRequest -UseBasicParsing "$base/shardfold-1.2.3-linux-x86_64.tar.gz" -OutFile (Join-Path $release 'shardfold-1.2.3-linux-x86_64.tar.gz')
+docker build --load --platform linux/amd64 -t shardfold-bench:repro .
+if ($LASTEXITCODE -ne 0) { throw 'Docker build failed' }
+$imageId = docker image inspect shardfold-bench:repro --format '{{.Id}}'
+if ($LASTEXITCODE -ne 0) { throw 'Docker image inspect failed' }
+docker run --rm --init --platform linux/amd64 --memory=7g --memory-swap=7g --shm-size=4g `
+  -e HF_TOKEN `
+  --mount type=volume,source=shardfold-hf-cache,target=/bench/checkpoints `
+  --mount "type=bind,source=$release,target=/release,readonly" `
+  --mount "type=bind,source=$out,target=/bench/results" `
+  $imageId python repro_container.py full-memory --workers 12 --image-id $imageId
+if ($LASTEXITCODE -ne 0) { throw 'Reproduction failed' }
+```
+
+For the on-disk CLI audit, replace `full-memory` with `full-cli`. The container prefetches the pinned models and then invokes `run_memory_linux.py` or `run.py` with its full protocol and the verified release.
+
+### Audit Integrity
+
+`run_memory_linux.py`, `run.py`, `models.json`, `benchmark.Dockerfile` and all tracked files in `results/` remain **byte-for-byte identical** in Git to the annotated `v1.2.3-audit-baseline` tag. Verify the Git diff and SHA-256 of every working-tree file against the tag using Bash with `sha256sum`. The checkout-filtered baseline accounts for line endings in existing Windows checkouts.
+
+```bash
+git diff --exit-code v1.2.3-audit-baseline -- run_memory_linux.py run.py models.json benchmark.Dockerfile results/
+(
+  set -euo pipefail
+  while IFS= read -r -d '' path; do
+    expected=$(git cat-file --filters --path="$path" "v1.2.3-audit-baseline:$path" | sha256sum)
+    actual=$(sha256sum < "$path")
+    if [ "$actual" != "$expected" ]; then
+      printf 'SHA-256 mismatch: %s\n' "$path" >&2
+      exit 1
+    fi
+    printf '%s  %s\n' "${actual%% *}" "$path"
+  done < <(git ls-tree -r -z --name-only v1.2.3-audit-baseline -- run_memory_linux.py run.py models.json benchmark.Dockerfile results/)
+)
+```
+
+The v1.2.3 Linux x86-64 release references commit `2d439782bfe9ab0b415c0ab53deeba987fcd33eb`. Its archive SHA-256 is `44e15e7399eb769b74a1e346718ee533f700f9d4a61eee8a4851af8402d72ad0`. [ShardFold v1.2.3 release](https://github.com/shardfold/shardfold/releases/tag/v1.2.3)
+
+The published environment files record the SHA-256 of the LF-encoded public `models.json`. The original measurement logs used the same manifest with CRLF line endings. The checkpoint revisions, sizes, and SHA-256 digests are identical. The recorded harness hashes refer to the scripts used for the measurements.
+
 ## In-Memory Decompression (Cold-Start / Model Loading)
 
 During model loading, the inference runtime needs decoded weights in memory before it can use them. This benchmark measures the decoder call with compressed bytes already resident and includes a ShardFold tmpfs input route. Storage reads, GPU transfers and runtime initialization can add to end-to-end cold-start time.
@@ -58,44 +166,5 @@ LZ4 -1 stores about 99.8% of the original bytes across these checkpoints, yieldi
 **90/90 exact SHA-256 matches** across three checkpoints, five codecs, one warm-up and five timed repetitions. Timing includes file I/O through output close. Native CLI timings include subprocess startup. ZipNN imports and setup occur before timing. The CLI run resumed after an I/O failure when the Windows host ran out of disk space. The final results retain all 70 verified pairs from before the interruption and add the 20 remaining timed pairs in the original order after Docker restarted.
 
 [Summary CSV](results/20261130-v123-xeon-wsl2/summary.csv) · [Individual samples](results/20261130-v123-xeon-wsl2/samples.json) · [Environment and component hashes](results/20261130-v123-xeon-wsl2/environment.json) · [Per-codec logs](results/20261130-v123-xeon-wsl2/)
-
-## Reproduce the results
-
-Use Linux x86-64 containers, 12 distinct CPU cores and at least 10 GiB of free Docker storage. Allow 7 GiB of container RAM and disable container swap on a cgroup v2 host or VM. The memory run needs 4 GiB of tmpfs at /dev/shm. The build uses Docker Hub, Debian, PyPI and PyTorch. The harness downloads and verifies the pinned checkpoints from Hugging Face on first use.
-
-Obtain the official Linux x86-64 archive and `SHA256SUMS.txt` from the public v1.2.3 release (tag commit `2d439782bfe9ab0b415c0ab53deeba987fcd33eb`). Place both in a directory named `release` beside this README. Both harnesses check the archive against the manifest and the pinned SHA-256 `44e15e7399eb769b74a1e346718ee533f700f9d4a61eee8a4851af8402d72ad0`. [ShardFold v1.2.3 release](https://github.com/shardfold/shardfold/releases/tag/v1.2.3)
-
-The published environment files record the SHA-256 of the LF-encoded public `models.json`. The original measurement logs used the same manifest with CRLF line endings. The checkpoint revisions, sizes, and SHA-256 digests are identical. The recorded harness hashes refer to the scripts used for the measurements.
-
-```sh
-docker build --platform linux/amd64 -t shardfold-bench:repro .
-image_id="$(docker image inspect shardfold-bench:repro --format '{{.Id}}')"
-
-docker run --name shardfold-memory --platform linux/amd64 \
-  --shm-size=4g --memory=7g --memory-swap=7g \
-  --mount "type=bind,source=$PWD/release,target=/release,readonly" \
-  shardfold-bench:repro python run_memory_linux.py --workers 12 \
-  --cache /bench/checkpoints --results /bench/results --image-id "$image_id" \
-  --release-archive /release/shardfold-1.2.3-linux-x86_64.tar.gz \
-  --checksums /release/SHA256SUMS.txt
-
-mkdir -p reproduction/v123-memory
-docker cp shardfold-memory:/bench/results/. reproduction/v123-memory/
-docker rm shardfold-memory
-
-docker run --name shardfold-cli --platform linux/amd64 \
-  --memory=7g --memory-swap=7g \
-  --mount "type=bind,source=$PWD/release,target=/release,readonly" \
-  shardfold-bench:repro python run.py --workers 12 \
-  --cache /bench/checkpoints --results /bench/results --image-id "$image_id" \
-  --release-archive /release/shardfold-1.2.3-linux-x86_64.tar.gz \
-  --checksums /release/SHA256SUMS.txt
-
-mkdir -p reproduction/v123-cli
-docker cp shardfold-cli:/bench/results/. reproduction/v123-cli/
-docker rm shardfold-cli
-```
-
-The harness selects one logical CPU per core from the available affinity mask. On a smaller machine, reduce `--workers` and report the resulting affinity. Throughput varies with hardware, scheduling and memory bandwidth.
 
 The kit is available under the MIT License. The ShardFold release and checkpoints retain their upstream terms. [MIT License](LICENSE)

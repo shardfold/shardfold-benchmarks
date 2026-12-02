@@ -5,3 +5,6 @@
 !run.py
 !run_memory_linux.py
 !models.json
+!prefetch.py
+!quick_smoke.py
+!repro_container.py
